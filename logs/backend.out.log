@@ -1721,3 +1721,42 @@ Unconditional classes:
     values
         (?, ?)
 2026-05-29T09:12:49.301-03:00 DEBUG 12012 --- [faltas-api] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-05-29T09:13:18.646-03:00  INFO 12012 --- [faltas-api] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29T09:13:18.646-03:00  INFO 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-29T09:13:18.646-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-29T09:13:18.646-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-29T09:13:18.646-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-29T09:13:18.667-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@7d619bcb
+2026-05-29T09:13:18.667-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@298cfe89
+2026-05-29T09:13:18.667-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-29T09:13:18.667-03:00  INFO 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 21 ms
+2026-05-29T09:13:18.703-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/auth/login", parameters={}
+2026-05-29T09:13:18.705-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to br.com.escolamusica.faltas.controller.AuthController#login(LoginRequest)
+2026-05-29T09:13:18.829-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [LoginRequest[email=admin@musica.com, senha=123456]]
+2026-05-29T09:13:18.935-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.ativo,
+        u1_0.email,
+        u1_0.nome,
+        u1_0.role,
+        u1_0.senha 
+    from
+        usuarios u1_0 
+    where
+        u1_0.email=?
+2026-05-29T09:13:19.002-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.ativo,
+        u1_0.email,
+        u1_0.nome,
+        u1_0.role,
+        u1_0.senha 
+    from
+        usuarios u1_0 
+    where
+        u1_0.email=?
+2026-05-29T09:13:19.161-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-29T09:13:19.161-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [LoginResponse[token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtdXNpY2EuY29tIiwibm9tZSI6IkFkbWluaXN0cmF (truncated)...]
+2026-05-29T09:13:19.170-03:00 DEBUG 12012 --- [faltas-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
